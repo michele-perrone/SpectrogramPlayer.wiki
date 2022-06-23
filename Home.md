@@ -2,16 +2,16 @@ This is the official documentation for [Spectrogram Player](https://github.com/m
 The project was entirely developed in Python and Jupiter Notebooks.
 The project has an official [DEMO here]().
 
-### Project structure:
+### Project structure
 - [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
 - [deep-griffinlim-iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/deep-griffinlim-iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
 
-### Datasets:
+### Datasets
 - [LJSpeech](https://keithito.com/LJ-Speech-Dataset/) 
 - [GTZAN](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification) 
 - [UrbanSound8k](https://urbansounddataset.weebly.com/urbansound8k.html) 
 
-### Review of the methods:
+### Review of the methods
 | Methods     | Input      | Output | Link |
 | ----------- | ----------- |------- | ---- |
 | Griffin-Lim | Linear spectrogram | Waveform | [Librosa's page](https://librosa.org/doc/main/generated/librosa.griffinlim.html) |
