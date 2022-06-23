@@ -1,5 +1,5 @@
 This is the official documentation for [Spectrogram Player](https://github.com/michele-perrone/SpectrogramPlayer).
-The project was entirely developed in Python and Jupiter Notebooks.
+The project was entirely developed in Python and Jupyter Notebook.
 The project has an official [DEMO here]().
 
 ### Project structure
