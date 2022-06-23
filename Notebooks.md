@@ -9,7 +9,7 @@ In this notebook, we use GstPEAQ to test the results obtained by the various tec
 The audio clips must be available as `.wav` audio files.   
 Please note that GstPEAQ comes only as Gst plugin or as a command-line utility. We will use it as the former by creating command strings to be executed on the local terminal. Therefore, you must install GstPEAQ on you local machine in order to run this notebook.   
 
-Here, is the [link](https://github.com/HSU-ANT/gstpeaq) to the REPO that we used.
+Here, is the [link](https://github.com/HSU-ANT/gstpeaq) to the GstPEAQ Repo that we used.
 
 ### [NeMo_Spectrogram_Testing.ipynb](https://github.com/michele-perrone/SpectrogramPlayer/blob/main/Source/Notebooks/NeMo_Spectrogram_Testing.ipynb)
 This is a testing notebook. Here, we try to understand what are the exact arguments, outputs and parameters of the following methods:
