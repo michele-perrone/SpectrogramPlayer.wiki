@@ -1,10 +1,20 @@
 This is the official documentation for [Spectrogram Player](https://github.com/michele-perrone/SpectrogramPlayer).
+The project was entirely developed in Python and Jupiter Notebooks.
+The project has an official [DEMO here]().
 
+### Project structure:
+- [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
+- [deep-griffinlim-iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/deep-griffinlim-iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
+
+### Datasets:
+- LJSpeech: [link](https://keithito.com/LJ-Speech-Dataset/)
+- GTZAN: [link](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification)
+- UrbanSound8k: [link](https://urbansounddataset.weebly.com/urbansound8k.html) 
 
 ### Review of the methods:
 | Methods     | Input      | Output | Link |
 | ----------- | ----------- |------- | ---- |
-| Griffin-Lim | Linear spectrogram | waveform | [Librosa's page](https://librosa.org/doc/main/generated/librosa.griffinlim.html) |
+| Griffin-Lim | Linear spectrogram | Waveform | [Librosa's page](https://librosa.org/doc/main/generated/librosa.griffinlim.html) |
 | MelGAN   | Mel-Spectrogram   | Waveform | [Nvidia catalog - MelGAN](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_melgan) | 
 | HiFi-Gan  | Mel-spectrogram | Waveform | [Nvidia catalog - HiFi-GAN](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_hifigan) | 
 | SqueezeWave | Mel-spectrogram | Waveform | [Nvidia catalog - SqueezeWave](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_squeezewave)|
