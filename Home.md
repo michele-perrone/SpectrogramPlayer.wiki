@@ -6,7 +6,7 @@ The project has an official [DEMO here]().
 - [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
 - [deep-griffinlim-iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/deep-griffinlim-iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
 
-### Datasets:
+### Datasets:
 - LJSpeech: [link](https://keithito.com/LJ-Speech-Dataset/)
 - GTZAN: [link](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification)
 - UrbanSound8k: [link](https://urbansounddataset.weebly.com/urbansound8k.html) 
