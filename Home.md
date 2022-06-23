@@ -1,12 +1,15 @@
-Welcome to the SpectrogramPlayer wiki!
+This is the official documentation for [Spectrogram Player](https://github.com/michele-perrone/SpectrogramPlayer).
 
-# Review of the methods:
-| Methods     | Input      | Output | Link | Parameters
-| ----------- | ----------- |------- | ---- | ---- |
-| Griffin-Lim | Linear spectrogram | waveform | https://librosa.org/doc/main/generated/librosa.griffinlim.html |
-| MelGAN   | Mel-Spectrogram   | Waveform | https://github.com/descriptinc/melgan-neurips | https://github.com/descriptinc/melgan-neurips/blob/6488045bfba1975602288de07a58570c7b4d66ea/mel2wav/modules.py#L26
-| HiFiGan  | Mel-spectrogram | Waveform | https://github.com/NVIDIA/NeMo/blob/75c166864541f8b90d525868512f0e4d8dac15da/nemo/collections/tts/models/hifigan.py | 
-| SqueezeWave | Mel-spectrogram | Waveform | https://github.com/NVIDIA/NeMo/blob/75c166864541f8b90d525868512f0e4d8dac15da/nemo/collections/tts/models/squeezewave.py |
-| UniGlow | Mel-spectrogram | Waveform | https://github.com/NVIDIA/NeMo/blob/75c166864541f8b90d525868512f0e4d8dac15da/nemo/collections/tts/models/uniglow.py |
-| UnivNet | Mel-spectrogram | Waveform| https://github.com/mindslab-ai/univnet | 
-| Deep Griffin-Lim | Mel-spectrogram | Waveform | https://github.com/Sytronik/deep-griffinlim-iteration | 
+
+## Review of the methods:
+| Methods     | Input      | Output | Link |
+| ----------- | ----------- |------- | ---- |
+| Griffin-Lim | Linear spectrogram | waveform | [Librosa's page](https://librosa.org/doc/main/generated/librosa.griffinlim.html) |
+| MelGAN   | Mel-Spectrogram   | Waveform | [Nvidia catalog - MelGAN](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_melgan) | 
+| HiFi-Gan  | Mel-spectrogram | Waveform | [Nvidia catalog - HiFi-GAN](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_hifigan) | 
+| SqueezeWave | Mel-spectrogram | Waveform | [Nvidia catalog - SqueezeWave](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_squeezewave)|
+| UniGlow | Mel-spectrogram | Waveform | [Nvidia catalog - UniGlow](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_uniglow) |
+| UnivNet | Mel-spectrogram | Waveform| [Nvidia catalog - UnivNet](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_en_lj_univnet)| 
+| Deep Griffin-Lim | Mel-spectrogram* | Waveform | [Reference Repo](https://github.com/Sytronik/deep-griffinlim-iteration) | 
+
+* Deep Griffin-Lim also adds a uniform noise to the original signal.
