@@ -14,10 +14,10 @@ Here, is the [link](https://github.com/HSU-ANT/gstpeaq) to the GstPEAQ Repo that
 ### [NeMo_Spectrogram_Testing.ipynb](https://github.com/michele-perrone/SpectrogramPlayer/blob/main/Source/Notebooks/NeMo_Spectrogram_Testing.ipynb)
 This is a testing notebook. Here, we try to understand what are the exact arguments, outputs and parameters of the following methods:
 
-'''
+˜˜˜
 - SpectrogramGenerator.generate_spectrogram(tokens=parsed)
 - Vocoder.convert_spectrogram_to_audio(spec=spectrogram)
-'''
+˜˜˜
 The goal is to use them independently, without running the entire end-to-end model.
 
 
