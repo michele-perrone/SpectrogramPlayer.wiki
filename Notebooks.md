@@ -26,4 +26,3 @@ The goal is to use them independently, without running the entire end-to-end mod
 This notebook is used for converting numpy arrays containing audio fragments into wav files.
 The audio fragments are both the originals and the reconstructed ones.
 The WAV files are then used to compute the PEAQ metrics.
-````
