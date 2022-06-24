@@ -1,5 +1,5 @@
 
-# Deep Griffin-Lim iteration:
+# Deep GriffinLim Iteration:
 Here we describe the steps to train the DGL model. Minor changes were made, w.r.t. the original Repo https://github.com/Sytronik/deep-griffinlim-iteration, to accomodate the use of multiple dataset and update legacy libraries.
 
 ## [Folder](https://github.com/michele-perrone/SpectrogramPlayer/tree/main/Source/deep-griffinlim-iteration) structure
