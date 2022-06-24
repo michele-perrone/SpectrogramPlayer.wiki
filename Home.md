@@ -1,6 +1,6 @@
-This is the official documentation for [Spectrogram Player](https://github.com/michele-perrone/SpectrogramPlayer).
-The project was entirely developed in Python and Jupyter Notebook.
-The project has an official [DEMO here](http://micheleperrone.it/spectrogramplayer/).
+This is the official documentation for [Spectrogram Player](https://github.com/michele-perrone/SpectrogramPlayer). \
+The project was entirely developed in Python and Jupyter Notebook. \
+We have an official [DEMO here](http://micheleperrone.it/spectrogramplayer/).
 
 ### Project structure
 - [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
