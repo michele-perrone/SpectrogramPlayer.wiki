@@ -4,7 +4,7 @@ We have an official [DEMO here](http://micheleperrone.it/spectrogramplayer/).
 
 ### Project structure
 - [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
-- [Deep-GriffinLim-Iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Deep-GriffinGim-Iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
+- [Deep-GriffinLim-Iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Deep-Griffin-Lim-iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
 - [WebPage](https://github.com/michele-perrone/SpectrogramPlayer/tree/main/WebPage) Contains the code of our demo web page.
 
 ### Datasets
