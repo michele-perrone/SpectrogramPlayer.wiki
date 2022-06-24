@@ -4,7 +4,7 @@ We have an official [DEMO here](http://micheleperrone.it/spectrogramplayer/).
 
 ### Project structure
 - [Notebooks](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Notebooks): contains all the Notebooks written for the comparison between the different algorithms.
-- [deep-griffinlim-iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/deep-griffinlim-iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
+- [Deep-GriffinLim-Iteration](https://github.com/michele-perrone/SpectrogramPlayer/wiki/Deep-GriffinGim-Iteration): contains the source code for the training and testing of Deep GriffinLim Iteration.
 - [WebPage](https://github.com/michele-perrone/SpectrogramPlayer/tree/main/WebPage) Contains the code of our demo web page.
 
 ### Datasets
@@ -21,6 +21,6 @@ We have an official [DEMO here](http://micheleperrone.it/spectrogramplayer/).
 | SqueezeWave | Mel-spectrogram | Waveform | [Nvidia catalog - SqueezeWave](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_squeezewave)|
 | UniGlow | Mel-spectrogram | Waveform | [Nvidia catalog - UniGlow](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_uniglow) |
 | UnivNet | Mel-spectrogram | Waveform| [Nvidia catalog - UnivNet](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/tts_en_lj_univnet)| 
-| Deep Griffin-Lim | Mel-spectrogram* | Waveform | [Reference Repo](https://github.com/Sytronik/deep-griffinlim-iteration) | 
+| Deep Griffin-Lim | Linear-spectrogram* | Waveform | [Reference Repo](https://github.com/Sytronik/deep-griffinlim-iteration) | 
 
 \* Deep Griffin-Lim also adds a uniform noise to the original signal.
